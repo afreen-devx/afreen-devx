@@ -1,35 +1,27 @@
-### building things from the bytes up.
+<p align="center">
+  <img src="assets/header.svg" alt="Hi, I'm Afreen. Building a database engine from scratch, an AI physics tutor, and learning how databases plan queries." width="100%">
+</p>
 
-**Now**
+<p align="center">
+  <img alt="profile views" src="https://komarev.com/ghpvc/?username=afreen-devx&style=flat-square&color=F5B942&label=profile+views">
+  <img alt="followers" src="https://img.shields.io/github/followers/afreen-devx?style=flat-square&color=6CC6FF&label=followers">
+  <img alt="stars" src="https://img.shields.io/github/stars/afreen-devx?style=flat-square&color=57D19A&label=stars">
+</p>
+
+### ﹂ now
 
 ﹂ building [**PicoDB**](https://github.com/afreen-devx/picodb), a relational database engine from scratch in pure Python<br>
 ﹂ built [**StuckPoint**](https://github.com/afreen-devx/stuckpoint) for the Homingo Hackathon, an AI physics tutor that speaks English, Telugu and Hindi<br>
 ﹂ learning how databases store data, survive crashes and plan queries
 
-**Open Source**
+### ﹂ projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/afreen-devx/picodb/main/assets/logo.svg" width="22" valign="middle"> <b><a href="https://github.com/afreen-devx/picodb">PicoDB</a></b>
-<p>A relational database engine with B+tree storage, a crash-safe write-ahead log, a SQL parser and a cost-based query planner. Zero dependencies.</p>
-<img alt="focus: databases" src="https://img.shields.io/badge/focus-databases-F5B942?style=flat-square">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img alt="stars" src="https://img.shields.io/github/stars/afreen-devx/picodb?style=flat-square&color=555">
-<img alt="forks" src="https://img.shields.io/github/forks/afreen-devx/picodb?style=flat-square&color=555">
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/afreen-devx/stuckpoint">StuckPoint</a></b>
-<p>A kinematics tutor for class 11 and 12 that finds the wrong idea behind a student's mistakes, tutors that one idea, and checks the learning with fixed answer keys.</p>
-<img alt="focus: AI tutoring" src="https://img.shields.io/badge/focus-AI%20tutoring-6CC6FF?style=flat-square">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-<img alt="stars" src="https://img.shields.io/github/stars/afreen-devx/stuckpoint?style=flat-square&color=555">
-<img alt="forks" src="https://img.shields.io/github/forks/afreen-devx/stuckpoint?style=flat-square&color=555">
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/afreen-devx/picodb"><img src="assets/picodb-card.svg" alt="PicoDB: a relational database engine written from scratch" width="49%"></a>
+  <a href="https://github.com/afreen-devx/stuckpoint"><img src="assets/stuckpoint-card.svg" alt="StuckPoint: a kinematics tutor that finds the wrong idea behind a student's mistakes" width="49%"></a>
+</p>
 
-**Highlights**
+### ﹂ highlights
 
 <table>
 <tr>
@@ -49,5 +41,17 @@
 </td>
 </tr>
 </table>
+
+### ﹂ toolkit
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+</p>
+
+### ﹂ streak
 
 <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=afreen-devx&theme=transparent&hide_border=true&ring=F5B942&fire=F5B942&currStreakLabel=F5B942">
