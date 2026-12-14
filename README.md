@@ -3,8 +3,6 @@
 </p>
 
 <p align="center">
-  <img alt="profile views" src="https://komarev.com/ghpvc/?username=afreen-devx&style=flat-square&color=F5B942&label=profile+views">
-  <img alt="followers" src="https://img.shields.io/github/followers/afreen-devx?style=flat-square&color=6CC6FF&label=followers">
   <img alt="stars" src="https://img.shields.io/github/stars/afreen-devx?style=flat-square&color=57D19A&label=stars">
 </p>
 
@@ -51,7 +49,3 @@
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 </p>
-
-### ﹂ streak
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=afreen-devx&theme=transparent&hide_border=true&ring=F5B942&fire=F5B942&currStreakLabel=F5B942">
