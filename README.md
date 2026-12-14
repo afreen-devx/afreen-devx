@@ -2,10 +2,6 @@
   <img src="assets/header.svg" alt="Hi, I'm Afreen. Building a database engine from scratch, an AI physics tutor, and learning how databases plan queries." width="100%">
 </p>
 
-<p align="center">
-  <img alt="stars" src="https://img.shields.io/github/stars/afreen-devx?style=flat-square&color=57D19A&label=stars">
-</p>
-
 ### ﹂ now
 
 ﹂ building [**PicoDB**](https://github.com/afreen-devx/picodb), a relational database engine from scratch in pure Python<br>
